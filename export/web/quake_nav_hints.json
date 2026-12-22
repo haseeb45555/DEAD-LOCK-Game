@@ -1,0 +1,531 @@
+{
+ "format": "deadlock-nav-hints-v1",
+ "map": "quake_dm6_exact_gpl_source",
+ "pathnodes": [
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -230.0,
+    724.0,
+    -40.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -890.0,
+    454.0,
+    500.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    90.0,
+    454.0,
+    -870.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1180.0,
+    734.0,
+    -30.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -610.0,
+    724.0,
+    490.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -670.0,
+    724.0,
+    -30.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -20.0,
+    694.0,
+    -310.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    50.0,
+    694.0,
+    -310.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -940.0,
+    514.0,
+    190.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    940.0,
+    424.0,
+    60.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    350.0,
+    584.0,
+    -630.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    400.0,
+    584.0,
+    -960.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    130.0,
+    424.0,
+    -740.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    130.0,
+    424.0,
+    -680.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -240.0,
+    424.0,
+    660.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -610.0,
+    424.0,
+    1170.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -890.0,
+    424.0,
+    1000.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -670.0,
+    694.0,
+    -60.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -90.0,
+    324.0,
+    -190.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    375.0,
+    324.0,
+    255.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    480.0,
+    584.0,
+    -1040.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -800.0,
+    424.0,
+    1040.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    420.0,
+    324.0,
+    200.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -160.0,
+    424.0,
+    660.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -30.0,
+    324.0,
+    -130.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -60.0,
+    724.0,
+    440.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1185.0,
+    614.0,
+    -1190.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    350.0,
+    324.0,
+    -30.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    350.0,
+    694.0,
+    -30.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -650.0,
+    584.0,
+    1120.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -930.0,
+    514.0,
+    -0.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    560.0,
+    424.0,
+    -660.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    990.0,
+    584.0,
+    -0.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -850.0,
+    449.0,
+    650.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    710.0,
+    449.0,
+    -850.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1110.0,
+    484.0,
+    1120.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -230.0,
+    34.0,
+    -40.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -430.0,
+    34.0,
+    -60.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -360.0,
+    34.0,
+    -60.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -540.0,
+    64.0,
+    -30.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -590.0,
+    694.0,
+    360.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -590.0,
+    694.0,
+    300.0
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    990.0,
+    584.0,
+    -960.0
+   ]
+  }
+ ],
+ "spawns": [
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -230.0,
+    724.0,
+    -40.0
+   ],
+   "yaw": -1.5708,
+   "quake": "info_player_start"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -890.0,
+    454.0,
+    500.0
+   ],
+   "yaw": 1.5708,
+   "quake": "info_player_deathmatch"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    90.0,
+    454.0,
+    -870.0
+   ],
+   "yaw": 3.1416,
+   "quake": "info_player_deathmatch"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -1180.0,
+    734.0,
+    -30.0
+   ],
+   "yaw": -1.5708,
+   "quake": "info_player_deathmatch"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -610.0,
+    724.0,
+    490.0
+   ],
+   "yaw": 3.1416,
+   "quake": "info_player_deathmatch"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -670.0,
+    724.0,
+    -30.0
+   ],
+   "yaw": -1.5708,
+   "quake": "info_player_deathmatch"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -60.0,
+    724.0,
+    440.0
+   ],
+   "yaw": -1.5708,
+   "quake": "info_player_deathmatch"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    1185.0,
+    614.0,
+    -1190.0
+   ],
+   "yaw": 2.3562,
+   "quake": "info_player_deathmatch"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    350.0,
+    324.0,
+    -30.0
+   ],
+   "yaw": 0.0,
+   "quake": "weapon_nailgun"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    350.0,
+    694.0,
+    -30.0
+   ],
+   "yaw": 0.0,
+   "quake": "weapon_grenadelauncher"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -650.0,
+    584.0,
+    1120.0
+   ],
+   "yaw": 0.0,
+   "quake": "weapon_supernailgun"
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -930.0,
+    514.0,
+    -0.0
+   ],
+   "yaw": 0.0,
+   "quake": "weapon_rocketlauncher"
+  }
+ ],
+ "offMeshConnections": [
+  {
+   "start": [
+    -930.0,
+    544.0,
+    -330.0
+   ],
+   "end": [
+    -795.0,
+    459.0,
+    845.0
+   ],
+   "radius": 40,
+   "bidirectional": false
+  },
+  {
+   "start": [
+    -870.0,
+    432.8,
+    840.0
+   ],
+   "end": [
+    -930.0,
+    552.8,
+    -275.0
+   ],
+   "radius": 40,
+   "bidirectional": false
+  },
+  {
+   "start": [
+    100.0,
+    359.0,
+    -20.0
+   ],
+   "end": [
+    -795.0,
+    459.0,
+    845.0
+   ],
+   "radius": 40,
+   "bidirectional": false
+  },
+  {
+   "start": [
+    -640.0,
+    49.0,
+    -30.0
+   ],
+   "end": [
+    160.0,
+    364.0,
+    -20.0
+   ],
+   "radius": 40,
+   "bidirectional": false
+  }
+ ],
+ "negotiationNodes": []
+}

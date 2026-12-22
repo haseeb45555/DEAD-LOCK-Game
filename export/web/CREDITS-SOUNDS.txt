@@ -1,0 +1,18 @@
+DEAD LOCK gun sounds - sources and licenses (downloaded 20 Dec 2026)
+
+Fire sounds (Freesound, Creative Commons 0 - free for commercial use, no attribution required):
+- HK416  wpn_hk416_shot_plr.wav  <- "Single Gunshot 4.2" by morganpurkis https://freesound.org/people/morganpurkis/sounds/384687/ CC0
+- AN-94  wpn_an94_shot_plr.wav   <- "Single Gunshot 5.2" by morganpurkis https://freesound.org/people/morganpurkis/sounds/386845/ CC0
+- FN FAL wpn_sa58_shot_plr.wav   <- "Rifle gunshot, one shot" by felix.blume https://freesound.org/people/felix.blume/sounds/710084/ CC0
+- SAR-21 wpn_saritch_shot_plr.wav<- "Reddit Gunshot" by qubodup https://freesound.org/people/qubodup/sounds/826162/ CC0
+- SIG SG 556 wpn_sig556_shot_plr.wav <- "Simple Gunshot Reverb Test" by morganpurkis https://freesound.org/people/morganpurkis/sounds/399268/ CC0
+- IWI X95 wpn_tar21_shot_plr.wav <- "Single Gunshot" by njjjjjjjjjjjjjjjjjjjjjjjj https://freesound.org/people/njjjjjjjjjjjjjjjjjjjjjjjjj/sounds/654375/ CC0
+- QBZ-95 wpn_type95_shot_plr.wav <- "Single Gunshot" by morganpurkis https://freesound.org/people/morganpurkis/sounds/369782/ CC0
+- XM8    wpn_xm8_shot_plr.wav    <- "gunshot 1" by Jakesapp23 https://freesound.org/people/Jakesapp23/sounds/221640/ CC0
+(Freesound HQ preview files used; trimmed, pitch-adjusted slightly per gun, normalized.)
+
+SCAR-H fire, reload and empty click (CC BY 4.0 - credit required):
+- SCAR-H wpn_scar_shot_plr.wav <- "Gun - Rifle Shot" 
+- Reload fly_assault_mag_out/bb/mag_in/bf.wav <- slices of "Gun - Rifle Reload"
+- Empty  dry_fire_00.wav <- "Gun - Dry Fire Click"
+Sound effects by vinish.dev (https://vinish.dev/free-sound-effects/guns-and-reloads), CC BY 4.0

@@ -1,0 +1,4 @@
+"Army Base Compound" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+Licence: https://creativecommons.org/licenses/by/4.0/
+Source page: https://vinish.dev/free-3d-models/military-game-worlds/army-base-compound
+Model scaled to game units (x20); collision/navmesh/spawns added for DEAD LOCK.

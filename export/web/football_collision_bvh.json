@@ -1,0 +1,43 @@
+{
+  "format": "hijacked-collision-bvh-v1",
+  "threeMeshBvhVersion": "0.9.14",
+  "source": "export/web/football_map.gltf",
+  "binary": "football_collision_bvh.bin",
+  "coordinateSystem": "three-y-up",
+  "vertices": 6048,
+  "triangles": 3024,
+  "bounds": {
+    "min": [
+      -2775,
+      -22,
+      -2200
+    ],
+    "max": [
+      2775,
+      965,
+      2200
+    ]
+  },
+  "buildMilliseconds": 56,
+  "byteLength": 124128,
+  "layout": {
+    "position": {
+      "byteOffset": 0,
+      "byteLength": 72576,
+      "type": "Float32Array",
+      "count": 18144
+    },
+    "index": {
+      "byteOffset": 72576,
+      "byteLength": 36288,
+      "type": "Uint32Array",
+      "count": 9072
+    },
+    "roots": [
+      {
+        "byteOffset": 108864,
+        "byteLength": 15264
+      }
+    ]
+  }
+}

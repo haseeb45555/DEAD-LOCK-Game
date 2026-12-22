@@ -1,0 +1,43 @@
+{
+  "format": "hijacked-collision-bvh-v1",
+  "threeMeshBvhVersion": "0.9.14",
+  "source": "export/web/deadlock_map.gltf",
+  "binary": "deadlock_collision_bvh.bin",
+  "coordinateSystem": "three-y-up",
+  "vertices": 7480,
+  "triangles": 3740,
+  "bounds": {
+    "min": [
+      -2560,
+      -32,
+      -1960
+    ],
+    "max": [
+      2560,
+      880,
+      1960
+    ]
+  },
+  "buildMilliseconds": 44,
+  "byteLength": 162512,
+  "layout": {
+    "position": {
+      "byteOffset": 0,
+      "byteLength": 89760,
+      "type": "Float32Array",
+      "count": 22440
+    },
+    "index": {
+      "byteOffset": 89760,
+      "byteLength": 44880,
+      "type": "Uint32Array",
+      "count": 11220
+    },
+    "roots": [
+      {
+        "byteOffset": 134640,
+        "byteLength": 27872
+      }
+    ]
+  }
+}

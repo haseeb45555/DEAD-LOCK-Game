@@ -1,0 +1,4 @@
+Football Stadium model: "Football Stadium" by vinish.dev (https://vinish.dev/free-3d-models/)
+Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source page: https://vinish.dev/free-3d-models/stadiums-and-arenas
+Model scaled to game units; no other changes.

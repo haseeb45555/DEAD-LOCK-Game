@@ -1,0 +1,26 @@
+QUAKE DM6 "The Dark Zone" (4th map) — exact geometry conversion
+----------------------------------------------------------------
+Map geometry converted directly from dm6.map, the original Quake map
+source released by John Romero in October 2006 under the GNU General
+Public License v2.0, via https://github.com/fzwoch/quake_map_source
+(465 of 471 brushes converted; sky/trigger/teleport-volume brushes
+excluded, teleporter destinations wired up in game code).
+
+The converted map geometry is distributed under GPL-2.0. Full license
+text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+Source .map file: https://github.com/fzwoch/quake_map_source/blob/master/dm6.map
+
+Textures are NOT id Software's. They are free replacement textures from
+the LibreQuake project (BSD 3-Clause, Copyright (c) 2019-2023
+Contributors to the LibreQuake project), brightened for this game:
+  med_block_1a, med_dbrick1, afloor1_4, metal4_4, t_wall1a, brick1,
+  ecop1_1, floor5_2
+from https://github.com/lavenderdotpet/LibreQuake (texture-wads/).
+LibreQuake license requires reproducing its copyright notice and
+disclaimer in documentation/materials provided with distribution;
+this file serves as that notice. LibreQuake is not affiliated with
+id Software. Quake is a trademark of id Software.
+
+Also checked: LibreQuake/QuadCompati (CC0/MIT-0/BSD-0 compatibility
+textures keyed to original names — only tiny placeholders for the DM6
+texture names) and OpenQuartz (GPL Quake content, no DM6 textures).

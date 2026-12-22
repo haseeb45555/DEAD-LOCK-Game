@@ -1,0 +1,43 @@
+{
+  "format": "hijacked-collision-bvh-v1",
+  "threeMeshBvhVersion": "0.9.14",
+  "source": "export/web/town_collision.gltf",
+  "binary": "town_collision_bvh.bin",
+  "coordinateSystem": "three-y-up",
+  "vertices": 13824,
+  "triangles": 5496,
+  "bounds": {
+    "min": [
+      -1150,
+      -28,
+      -950
+    ],
+    "max": [
+      1150,
+      380,
+      950
+    ]
+  },
+  "buildMilliseconds": 60,
+  "byteLength": 273984,
+  "layout": {
+    "position": {
+      "byteOffset": 0,
+      "byteLength": 165888,
+      "type": "Float32Array",
+      "count": 41472
+    },
+    "index": {
+      "byteOffset": 165888,
+      "byteLength": 65952,
+      "type": "Uint32Array",
+      "count": 16488
+    },
+    "roots": [
+      {
+        "byteOffset": 231840,
+        "byteLength": 42144
+      }
+    ]
+  }
+}

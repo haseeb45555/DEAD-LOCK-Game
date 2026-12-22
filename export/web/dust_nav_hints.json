@@ -1,0 +1,774 @@
+{
+ "format": "deadlock-nav-hints-v1",
+ "map": "deadlock_dust_town",
+ "pathnodes": [
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1050,
+    4,
+    -700
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1050,
+    4,
+    -250
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1050,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1050,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1050,
+    4,
+    200
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1050,
+    4,
+    350
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1050,
+    4,
+    500
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -1050,
+    4,
+    650
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    -550
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    -400
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    -250
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    200
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    350
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -900,
+    4,
+    500
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -750,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -750,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -750,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -750,
+    4,
+    800
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -600,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -600,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -450,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -450,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -450,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -300,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -300,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -300,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -150,
+    4,
+    -700
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -150,
+    4,
+    -550
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -150,
+    4,
+    -400
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -150,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -150,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    -150,
+    4,
+    650
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    -700
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    -400
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    -250
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    200
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    350
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    500
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    650
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    0,
+    4,
+    800
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    150,
+    4,
+    -700
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    150,
+    4,
+    -550
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    150,
+    4,
+    -400
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    150,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    150,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    150,
+    4,
+    350
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    150,
+    4,
+    500
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    300,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    300,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    300,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    450,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    450,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    450,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    600,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    600,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    750,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    750,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    750,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    750,
+    4,
+    800
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    -850
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    -550
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    -400
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    -250
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    200
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    350
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    500
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    900,
+    4,
+    800
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1050,
+    4,
+    -700
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1050,
+    4,
+    -250
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1050,
+    4,
+    -100
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1050,
+    4,
+    50
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1050,
+    4,
+    200
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1050,
+    4,
+    350
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1050,
+    4,
+    500
+   ]
+  },
+  {
+   "classname": "node_pathnode",
+   "position": [
+    1050,
+    4,
+    650
+   ]
+  }
+ ],
+ "spawns": [
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    0,
+    4,
+    830
+   ],
+   "yaw": 0.0
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    900,
+    4,
+    -420
+   ],
+   "yaw": 2.007423486608438
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -900,
+    4,
+    -420
+   ],
+   "yaw": -2.007423486608438
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    950,
+    4,
+    760
+   ],
+   "yaw": 0.8960553845713439
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -950,
+    4,
+    760
+   ],
+   "yaw": -0.8960553845713439
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    0,
+    4,
+    -830
+   ],
+   "yaw": 3.141592653589793
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    980,
+    4,
+    120
+   ],
+   "yaw": 1.4489538897749794
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -980,
+    4,
+    120
+   ],
+   "yaw": -1.4489538897749794
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    170,
+    4,
+    60
+   ],
+   "yaw": 1.2315037123408519
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    520,
+    4,
+    0
+   ],
+   "yaw": 1.5707963267948966
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    -520,
+    4,
+    0
+   ],
+   "yaw": -1.5707963267948966
+  },
+  {
+   "classname": "mp_dm_spawn",
+   "position": [
+    0,
+    4,
+    420
+   ],
+   "yaw": 0.0
+  }
+ ],
+ "offMeshConnections": [],
+ "negotiationNodes": []
+}

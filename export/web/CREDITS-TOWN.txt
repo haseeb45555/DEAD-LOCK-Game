@@ -1,0 +1,5 @@
+HILL TOWN map models: "Tactical Shooter Hill Town" pack via 3DAssets.dev
+Pack page: https://3dassets.dev/packs/tactical-shooter-hill-town
+Demo layout: https://3dassets.dev/demos/tactical-shooter-hill-town
+Licence: CC0 1.0 Universal (public domain, no attribution required)
+Models merged/decimated and extra buildings/cover composed for DEAD LOCK.

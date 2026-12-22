@@ -1,0 +1,43 @@
+{
+  "format": "hijacked-collision-bvh-v1",
+  "threeMeshBvhVersion": "0.9.14",
+  "source": "export/web/dust_collision.gltf",
+  "binary": "dust_collision_bvh.bin",
+  "coordinateSystem": "three-y-up",
+  "vertices": 2640,
+  "triangles": 1320,
+  "bounds": {
+    "min": [
+      -2000,
+      -32,
+      -1740
+    ],
+    "max": [
+      2000,
+      880,
+      1740
+    ]
+  },
+  "buildMilliseconds": 6,
+  "byteLength": 57472,
+  "layout": {
+    "position": {
+      "byteOffset": 0,
+      "byteLength": 31680,
+      "type": "Float32Array",
+      "count": 7920
+    },
+    "index": {
+      "byteOffset": 31680,
+      "byteLength": 15840,
+      "type": "Uint32Array",
+      "count": 3960
+    },
+    "roots": [
+      {
+        "byteOffset": 47520,
+        "byteLength": 9952
+      }
+    ]
+  }
+}
