@@ -4,7 +4,7 @@
 
 **DEAD LOCK** is a browser-based first-person shooter made by **Haseeb Ullah**. It runs locally in your browser — no install, no download of the game engine, everything is included.
 
-![DEAD LOCK logo](DEAD-LOCK-logo.png) ![DEAD LOCK Container Yard gameplay](DEAD-LOCK-gameplay-container.jpg)
+![DEAD LOCK menu](DEAD-LOCK-banner.jpg) ![DEAD LOCK Container Yard gameplay](DEAD-LOCK-gameplay-container.jpg)
 
 ## About
 
